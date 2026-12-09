@@ -1,20 +1,20 @@
 {
-  "name": "bravado_core",
-  "package": "bravado-core",
-  "version": "1.0.0",
-  "title": "مكتبة bravado_core — مكتبة bravado_core للغة APL للغة APL",
-  "description": "مكتبة bravado_core للغة APL. كلمات عربية للغة APL تلف حزمة bravado_core.",
-  "entry": "bravado_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bravado-core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bravado_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bravado_core"
+ "name": "bravado_core",
+ "package": "bravado-core",
+ "version": "1.0.0",
+ "title": "مكتبة bravado_core للغة APL",
+ "description": "مكتبة bravado_core للغة APL. كلمات عربية للغة APL تلف حزمة bravado_core.",
+ "entry": "bravado_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bravado-core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bravado_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bravado_core"
 }
